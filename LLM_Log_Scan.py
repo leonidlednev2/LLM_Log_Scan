@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 
-import openai
+from openai import OpenAI
 import time
 import argparse
 from datetime import datetime
