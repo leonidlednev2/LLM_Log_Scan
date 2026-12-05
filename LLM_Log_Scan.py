@@ -12,7 +12,6 @@ args = parser.parse_args()
 
 BASE_URL = None # CHANGEME
 API_KEY  = None # CHANGEME
-LOG_FILE = sys.argv[1]
 
 TOOL_NAME = "LLM_Log_Scan"
 LABEL_RE = re.compile(r"^LABEL:\s*(\w+)", re.IGNORECASE | re.MULTILINE)
