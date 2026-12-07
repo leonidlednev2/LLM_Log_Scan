@@ -1,0 +1,35 @@
+title: Suspicious Web Scanning Activity Using Known Attack Tools  
+id: 4a5e7c8f-1b2d-4e9a-9f0c-3a7b6d5e4c3b  
+status: experimental  
+description: Detects common web scanning behavior associated with automated vulnerability scanners and LFI/credential enumeration attempts using known malicious user agents or sensitive path access patterns.  
+author: Detection Engineer  
+date: 2026/07/25  
+logsource:  
+  category: web_proxy  
+  product: apache  
+  service: access  
+detection:  
+  selection:  
+    - user_agent:  
+        - 'sqlmap/'  
+        - 'Nikto/'  
+        - 'masscan/'  
+        - 'python-requests/'  
+        - 'curl/'  
+    - request_uri:  
+        - '/phpmyadmin/'  
+        - '/wp-login.php'  
+        - '/admin/config.php'  
+        - '/.env'  
+        - '/xmlrpc.php'  
+        - '/../../../../etc/passwd'  
+  condition: selection  
+fields:  
+  - client_ip  
+  - request_uri  
+  - user_agent  
+  - status_code  
+falsepositives:  
+  - Legitimate security testing with authorization  
+  - Automated monitoring tools  
+level: high
