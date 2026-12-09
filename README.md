@@ -3,12 +3,13 @@
 A security tool that uses an LLM to scan logs
 
 Files:
-* `assessment.md`: Example ran on my laptop's journal (using tool version 1)
+
+* `logtriage.py`: The tool
+* `test_logtriage.py`: Unit tests for the tool
 * `README.md`: This file
-* `requirements.txt`: Python dependencies
-* `notebook.ipynb`: First version of the tool
-* `notebook2.ipynb`: Second version of the tool
-* `triage_results.csv`, `triage_results.json`: Results generated from the second version of the tool
-* `detection_rule.sigma`: Detection rule generated from the above two files
+* `DEMO.md`: A test run of the tool
+* `requirements.txt`, `requirements-dev.txt`: Python dependencies
+* `results.csv`, `results.json`: Results generated from the second version of the tool
+* `rule.sigma`: Detection rule generated from the above two files
 
 MIT-licensed
