@@ -1,16 +1,6 @@
 #!/usr/bin/env python3
-"""
-BOILERPLATE: logtriage - AI-powered security log triage CLI (IS2083 Lab 7).
+# SPDX-License-Identifier: MIT
 
-This is a scaffold for the capstone. Fill in the TODO sections by bringing over
-the code you already wrote in Labs 5 and 6, and wiring up the command line.
-The parts that are NEW for the capstone (connecting via environment variables,
-and the file input/output helpers) are provided for you.
-
-Build and test one piece at a time:
-    python logtriage.py --help
-    python -m pytest
-"""
 from __future__ import annotations
 
 import argparse
